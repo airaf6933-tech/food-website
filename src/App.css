@@ -3285,3 +3285,216 @@ html {
   color: #fff !important;
   background: #d71920 !important;
 }
+
+@media (max-width: 700px) {
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  .site-shell {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 12px 0;
+    margin: 0 auto;
+  }
+
+  .topbar {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 8px;
+    padding: 2px 2px 12px;
+  }
+
+  .brand {
+    min-width: 0;
+    max-width: calc(100% - 86px);
+    gap: 7px;
+  }
+
+  .brand > svg {
+    width: 29px;
+    height: 29px;
+  }
+
+  .brand > span:last-child {
+    font-size: clamp(19px, 5.7vw, 23px);
+    white-space: nowrap;
+  }
+
+  .header-cart {
+    flex: 0 0 auto;
+    margin-left: auto;
+    padding: 9px 12px;
+    gap: 6px;
+  }
+
+  .topbar nav {
+    order: 3;
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3px;
+    margin: 0;
+  }
+
+  .topbar nav a {
+    flex: 1 1 0;
+    min-width: 0;
+    text-align: center;
+    white-space: nowrap;
+    padding: 9px 4px;
+    font-size: clamp(10px, 2.8vw, 12px);
+  }
+
+  .page-wrap {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero-banner {
+    width: 100%;
+    min-height: 0;
+    height: clamp(300px, 82vw, 340px);
+    margin: 8px 0 16px;
+    border-radius: 20px;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+    padding: 24px 20px;
+  }
+
+  .hero-kicker {
+    max-width: 100%;
+    font-size: 9px;
+    padding: 7px 10px;
+  }
+
+  .hero-content h1 {
+    max-width: 100%;
+    font-size: clamp(34px, 10.5vw, 42px);
+    line-height: 1.02;
+    letter-spacing: -1.5px;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-content h2 {
+    max-width: 100%;
+    font-size: clamp(18px, 5.2vw, 21px);
+    line-height: 1.15;
+  }
+
+  .hero-content p {
+    max-width: 100%;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  .hero-button {
+    padding: 11px 17px;
+    font-size: 12px;
+  }
+
+  .feature-grid {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .feature-tile {
+    min-width: 0;
+    min-height: 76px;
+    padding: 11px 9px;
+    gap: 8px;
+    border-radius: 15px;
+  }
+
+  .feature-tile > svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .feature-tile b {
+    font-size: 11px;
+    line-height: 1.2;
+  }
+
+  .feature-tile span {
+    font-size: 9px;
+    line-height: 1.25;
+  }
+
+  .menu-tools {
+    width: 100%;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .menu-search {
+    width: 100%;
+  }
+
+  .filter-row {
+    width: 100%;
+  }
+
+  .filter-row > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .product-grid,
+  .best-sellers-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .customer-reviews {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 380px) {
+  .site-shell {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .brand > span:last-child {
+    font-size: 19px;
+  }
+
+  .brand > svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .topbar nav a {
+    padding: 8px 2px;
+    font-size: 10px;
+  }
+
+  .hero-content {
+    padding: 22px 17px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .feature-tile {
+    padding: 10px 7px;
+    gap: 6px;
+  }
+}
